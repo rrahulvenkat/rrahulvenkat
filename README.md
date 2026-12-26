@@ -30,9 +30,7 @@ A practical, security-first way of learning by building:
 7. **Communicate: share what I learn.** Publish the problem, design, results,
    what failed and why, and be clear about what's built and what's not yet.
 
-**My philosophy: Learn → Experiment → Understand → Share.** Good engineering
-comes from understanding the problem, making informed decisions, challenging
-assumptions and improving through evidence.
+**My philosophy: Learn → Experiment → Understand → Share.** I strongly believe that good engineering comes from understanding the problem, making informed decisions, challenging assumptions and improving through evidence.
 
 ## 🛡️ Securing AI Systems
 
