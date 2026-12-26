@@ -12,90 +12,27 @@ them safe to rely on.
 
 **Understand → Choose → Build → Attack → Defend → Measure → Communicate**
 
-I approach engineering through a practical, security-first learning process. My goal is to understand real-world problems, identify emerging opportunities and risks, build working solutions, challenge them through adversarial testing and validate their effectiveness with measurable evidence.
+A practical, security-first way of learning by building:
 
-<details>
-<summary><b>The seven steps in detail</b></summary>
+1. **Understand: problems, trends and priorities.** Start from the user's
+   problem; follow threat intelligence (MITRE ATT&CK, MITRE ATLAS, OWASP)
+   and new research to decide what matters now.
+2. **Choose: evidence over hype.** The simplest tool that works, picked by
+   experiment: regex where it beats an LLM, AI where reasoning adds value.
+3. **Build: complete solutions.** Working, tested, maintainable tools with
+   clean APIs, error handling and reproducible deployment, not one-off scripts.
+4. **Attack: challenge what I build.** Red-team my own systems with
+   reproducible attacks, mapped to ATT&CK, ATLAS or OWASP.
+5. **Defend: enforce security outside the model.** Validate AI output
+   against trusted data; enforce authorization and least privilege in code.
+6. **Measure: evidence over demos.** Repeatable experiments against a
+   baseline: security, accuracy, cost and performance.
+7. **Communicate: share what I learn.** Publish the problem, design, results,
+   what failed and why, and be clear about what's built and what's not yet.
 
-### 1. Understand — Problems, Trends and Priorities
-
-Start by understanding the real user's problem, business context and desired outcomes.
-
-Explore the latest industry trends, emerging technologies, threat intelligence, security research and changing user needs. Identify what is becoming important, why it matters now and which problems deserve priority.
-
-Follow resources such as MITRE ATT&CK, MITRE ATLAS, OWASP guidance, industry reports and emerging research to understand the threat landscape. Translate these insights into practical use cases, threat models and measurable problem statements before deciding what to build.
-
-Prioritize based on business impact, urgency, security exposure, user relevance and feasibility.
-
-### 2. Choose — Evidence Over Hype
-
-Choose the simplest technology that effectively solves the problem, not necessarily the newest.
-
-Evaluate alternatives based on accuracy, performance, cost, complexity, scalability and maintainability. Compare approaches through experiments and measurable results rather than assumptions.
-
-For example, use deterministic code or regex where it is more reliable and efficient than an LLM. Use AI where reasoning, interpretation or adaptation genuinely adds value.
-
-### 3. Build — Engineer Complete Solutions
-
-Build working, maintainable tools rather than isolated scripts.
-
-Focus on:
-- Well-designed APIs and integrations.
-- Authentication and authorization.
-- Data persistence and reliable processing.
-- Error handling and edge-case management.
-- Automated unit, integration and security tests.
-- Docker and reproducible deployment.
-- Logging, monitoring and observability.
-
-Aim for solutions that are usable, testable, maintainable and capable of evolving beyond a prototype.
-
-### 4. Attack — Challenge What I Build
-
-Red-team my own systems. Assume that inputs, users, agents and integrations can behave unexpectedly or maliciously.
-
-Explore adversarial inputs, privilege escalation, prompt injection, authorization bypasses, data leakage and other relevant attack scenarios.
-
-Map findings to MITRE ATT&CK, MITRE ATLAS or OWASP frameworks where applicable. Build reproducible attack scenarios and use the findings to identify weaknesses.
-
-### 5. Defend — Enforce Security Independently
-
-Build security controls outside the model's reasoning process.
-
-Validate AI-generated outputs against trusted data. Enforce authorization deterministically in code rather than relying on model instructions. Apply least privilege, secure identity management, input validation and appropriate human oversight.
-
-Design systems so that a compromised or manipulated component cannot independently expand its permissions or bypass security controls.
-
-### 6. Measure — Evidence Over Demos
-
-Run repeatable experiments and compare results against baselines.
-
-Measure:
-- Security effectiveness and attack detection.
-- Accuracy, false positives and false negatives.
-- Performance, latency and resource consumption.
-- Operational and infrastructure costs.
-- Reliability and scalability.
-
-Document experimental conditions, results, limitations and improvements. Prefer reproducible evidence over impressive-looking demonstrations.
-
-### 7. Communicate — Share What I Learn
-
-Document and publish the engineering journey: the problem, research, architecture, design decisions, implementation, experiments, what worked, what failed and why.
-
-Share reproducible results, architecture diagrams, code, test reports and practical lessons with the community.
-
-Be transparent about limitations and distinguish between implemented capabilities, experimental findings and future improvements.
-
-</details>
-
----
-
-### My Philosophy
-
-**Learn → Experiment → Understand → Share**
-
-I believe good engineering comes from understanding the problem, making informed decisions, building practical solutions, challenging assumptions and continuously improving through evidence.
+**My philosophy: Learn → Experiment → Understand → Share.** Good engineering
+comes from understanding the problem, making informed decisions, challenging
+assumptions and improving through evidence.
 
 ## 🛡️ Securing AI Systems
 
