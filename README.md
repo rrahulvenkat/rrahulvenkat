@@ -58,6 +58,7 @@ built while learning, kept separate from the finished projects.
 |---|---|---|
 | [python_learning_journey](https://github.com/rrahulvenkat/python_learning_journey) | My foundations: algorithms, data structures, log parsing, encodings, and the OOP lessons the detection engine grew out of. Plus an advanced section with security examples: decorators for access control and rate limiting, context managers, concurrency and the GIL, asyncio networking, and pytest | Depth behind the tools |
 | [security mini-projects](https://github.com/rrahulvenkat/python_learning_journey/tree/main/projects) | Short, self-contained tools: password strength the way crackers guess, file integrity monitoring, breaking classic ciphers, hash cracking with salts and slow hashes, attack-path graphs, a vulnerable-by-design app (SQLi, XSS, path traversal) exploited then fixed, 2FA codes (TOTP) built from scratch and checked against the RFC test values, login tokens (JWTs) forged five ways then checked properly, a secrets scanner that finds leaked keys in files and git history, and a port scanner that identifies services from their banners and flags newly opened ports | The fundamentals, each with a demo and tests |
+| [langgraph-learning-journey](https://github.com/rrahulvenkat/langgraph-learning-journey) | In progress: learning LangGraph through eight small exercises set in a toy security operations centre, from state graphs and routing to human approval, crash recovery and guarded tool calls. The lessons, tests and reference solutions were written with Claude Code; I'm writing the exercise code and notes myself as I go | Preparing for the AI SOC agent, one tested step at a time |
 
 ## 🛠️ Toolkit
 
@@ -80,7 +81,8 @@ built while learning, kept separate from the finished projects.
   ingestion checks and output filters, all measured
   ([ai-security-lab, project 02](https://github.com/rrahulvenkat/ai-security-lab/tree/main/projects/02_rag_poisoning)).
 - **Next: an AI SOC agent** that triages alerts from a Wazuh lab, which
-  I'll then attack and harden the same way.
+  I'll then attack and harden the same way. I'm learning LangGraph for it first
+  ([langgraph-learning-journey](https://github.com/rrahulvenkat/langgraph-learning-journey)).
 
 ## 🎯 My Goal
 
