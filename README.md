@@ -8,6 +8,9 @@ understand what the user needs, build it, measure it, and explain it. My focus
 is where **AI and cybersecurity** meet: using LLMs where they help, and making
 them safe to rely on.
 
+**📊 [See my security projects on one page](https://rrahulvenkat.github.io/security-portfolio/)**: how they
+connect, their measured results, and a five-minute demo.
+
 ## 🧭 How I Work
 
 **Understand → Choose → Build → Attack → Defend → Measure → Communicate**
